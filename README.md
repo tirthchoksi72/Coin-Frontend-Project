@@ -1,5 +1,8 @@
 # Crypto Currency Tracker
 
+> 📦 **Migrated from [@Tirthchoksi22](https://github.com/Tirthchoksi22/Coin-Frontend-Project)**: this is my own project, moved here from my original GitHub account. I lost access to that account after losing its security credentials (2FA/recovery), so I've moved all my repositories to this new account, [@tirthchoksi72](https://github.com/tirthchoksi72). The full commit history is preserved, and you can compare it with the original repo.
+
+
 A React frontend for checking live cryptocurrency prices. You pick a coin from the dropdown, click **Get Data**, and the app shows its current USD price from the [CoinGecko API](https://www.coingecko.com/en/api).
 
 > 🚀📊 Stay ahead of the market: track and analyse crypto in real time.
